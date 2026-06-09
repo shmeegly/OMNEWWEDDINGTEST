@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olivia &amp; Megan | Gift Details</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#f6f0e6;
+  --ivory:#fffaf1;
+  --parchment:#e8d8c3;
+  --sand:#c8b39b;
+  --blue:#173f66;
+  --ink:#122b47;
+  --soft:#4e6680;
+  --white:#fffaf1;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--parchment);
+  color:var(--ink);
+  line-height:1.7;
+}
+a{color:inherit;text-decoration:none}
+.page{
+  min-height:100vh;
+  padding:2rem 1.2rem;
+}
+.paper{
+  max-width:1120px;
+  margin:0 auto;
+  background:rgba(255,250,241,.94);
+  border:1px solid rgba(200,179,155,.78);
+  box-shadow:0 18px 60px rgba(18,43,71,.06);
+  padding:clamp(1.5rem,4vw,3.4rem);
+}
+.topbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  margin-bottom:3rem;
+}
+.brand{
+  font-size:.68rem;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--blue);
+}
+.back{
+  font-size:.62rem;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--soft);
+  border-bottom:.5px solid rgba(23,63,102,.35);
+}
+.hero{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:2.6rem;
+  align-items:start;
+  padding-bottom:2.2rem;
+  border-bottom:1px solid rgba(200,179,155,.55);
+}
+.label{
+  font-size:.66rem;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--blue);
+  margin-bottom:.8rem;
+}
+h1,h2,h3{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:400;
+  color:var(--ink);
+}
+h1{
+  font-size:clamp(3.4rem,8vw,7rem);
+  line-height:.88;
+  font-weight:300;
+}
+h1 em{
+  color:var(--blue);
+  font-style:italic;
+}
+.intro p,
+.body-copy{
+  color:var(--soft);
+  font-size:.98rem;
+  line-height:1.75;
+}
+.intro p + p{margin-top:.9rem}
+.section{
+  padding-top:2.2rem;
+}
+.section h2{
+  font-size:clamp(2rem,4vw,3.2rem);
+  line-height:1;
+  margin-bottom:1rem;
+}
+.how-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1rem;
+  margin-top:1.4rem;
+}
+.how-card,
+.bank-card{
+  background:var(--white);
+  border:1px solid rgba(200,179,155,.68);
+  padding:1.35rem 1.3rem;
+}
+.num{
+  font-family:'Cormorant Garamond',serif;
+  color:var(--blue);
+  font-size:1.45rem;
+  line-height:1;
+  margin-bottom:.65rem;
+}
+.how-card p,
+.bank-card p,
+.bank-card li{
+  color:var(--soft);
+  font-size:.9rem;
+  line-height:1.65;
+}
+.bank-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1.1rem;
+  margin-top:1.4rem;
+}
+.bank-card h3{
+  font-size:1.55rem;
+  line-height:1.05;
+  margin-bottom:.65rem;
+}
+.bank-card ul{
+  list-style:none;
+  display:grid;
+  gap:.45rem;
+  margin-top:.9rem;
+}
+.bank-card strong{
+  color:var(--ink);
+  font-weight:500;
+}
+.reference{
+  margin-top:1.5rem;
+  padding:1.2rem 1.35rem;
+  border:1px solid rgba(23,63,102,.22);
+  background:rgba(232,216,195,.38);
+}
+.reference p{
+  font-size:.9rem;
+  color:var(--soft);
+}
+.close{
+  text-align:center;
+  margin-top:3rem;
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.75rem;
+  font-style:italic;
+  color:var(--blue);
+}
+@media(max-width:900px){
+  .hero,.how-grid,.bank-grid{grid-template-columns:1fr}
+  .topbar{align-items:flex-start;flex-direction:column}
+}
+</style>
+</head>
+<body>
+<main class="page">
+  <article class="paper">
+    <div class="topbar">
+      <p class="brand">Olivia &amp; Megan</p>
+      <a class="back" href="index.html#gifts">Back to gift list</a>
+    </div>
+
+    <section class="hero">
+      <div>
+        <p class="label">Gift Details</p>
+        <h1>Welcome</h1>
+      </div>
+      <div class="intro">
+        <p>We&rsquo;re so excited to be celebrating our wedding with you and can&rsquo;t wait to have everyone we love in one place.</p>
+        <p>You&rsquo;ll find all the important details for the day here.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="label">Gifts</p>
+      <h2>Your presence truly means everything to us.</h2>
+      <p class="body-copy">For those who have asked, we&rsquo;ve put together a way to contribute towards our family, honeymoon, and future home together.</p>
+    </section>
+
+    <section class="section">
+      <p class="label">How it works</p>
+      <div class="how-grid">
+        <div class="how-card">
+          <p class="num">1</p>
+          <p>You can choose a gift and contribute the amount shown.</p>
+        </div>
+        <div class="how-card">
+          <p class="num">2</p>
+          <p>All contributions are made via bank transfer and go directly to us.</p>
+        </div>
+        <div class="how-card">
+          <p class="num">3</p>
+          <p>When sending your gift, please include the gift name and your own name in the reference so we know who it&rsquo;s from.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="bank-details">
+      <p class="label">How to send your gift</p>
+      <div class="bank-grid">
+        <div class="bank-card">
+          <h3>UK guests</h3>
+          <p>Please use our UK bank details.</p>
+          <ul>
+            <li><strong>Account name:</strong> [your name]</li>
+            <li><strong>Sort code:</strong> [XXXXXX]</li>
+            <li><strong>Account number:</strong> [XXXXXXXX]</li>
+          </ul>
+        </div>
+
+        <div class="bank-card">
+          <h3>Europe</h3>
+          <p>Please use SEPA transfer.</p>
+          <ul>
+            <li><strong>IBAN:</strong> [XXXXXXXXXXXX]</li>
+            <li><strong>BIC/SWIFT:</strong> [XXXXXX]</li>
+          </ul>
+        </div>
+
+        <div class="bank-card">
+          <h3>Canada, Brazil &amp; international guests</h3>
+          <p>International transfers are welcome using the same details above.</p>
+          <p>Please select international bank transfer via your bank.</p>
+        </div>
+      </div>
+
+      <div class="reference">
+        <p>Please include the gift name and your own name in the payment reference, for example <strong>Honeymoon 100 Megan</strong>, <strong>Homerton 250 Olivia</strong>, or <strong>IVF Open Your Name</strong>.</p>
+      </div>
+    </section>
+
+    <p class="close">Can&rsquo;t wait to celebrate with you</p>
+  </article>
+</main>
+</body>
+</html>
